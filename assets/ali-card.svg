@@ -47,56 +47,61 @@
 
 <!-- System Specs (Neofetch style) -->
 <g class="fade-in" style="animation-delay: 0.25s;">
-  <g transform="translate(50, 380)">
+  <g transform="translate(50, 376)">
     <!-- Academic Position -->
     <text x="0" y="0" class="spec-lbl">Position</text>
     <text x="175" y="0" fill="#8b949e">:</text>
     <text x="195" y="0" class="spec-val-hi" fill="#39d353">Dosen (Lektor) <tspan fill="#8b949e" font-weight="normal">(NIP: 202110259 · NIDN: 0327119601)</tspan></text>
 
     <!-- Specialization -->
-    <text x="0" y="34" class="spec-lbl">Specialization</text>
-    <text x="175" y="34" fill="#8b949e">:</text>
-    <text x="195" y="34" class="spec-val-hi" fill="#c084fc">Digital Image Processing &amp; Applied AI</text>
+    <text x="0" y="32" class="spec-lbl">Specialization</text>
+    <text x="175" y="32" fill="#8b949e">:</text>
+    <text x="195" y="32" class="spec-val-hi" fill="#c084fc">Computer Vision, Machine Learning &amp; Image Processing</text>
 
     <!-- Mobile Ecosystem (Flutter & React Native) -->
-    <text x="0" y="68" class="spec-lbl">Mobile Stack</text>
-    <text x="175" y="68" fill="#8b949e">:</text>
-    <text x="195" y="68" class="spec-val"><tspan fill="#38bdf8" font-weight="600">Flutter</tspan>, <tspan fill="#61dafb" font-weight="600">React Native</tspan>, Dart, Android (Kotlin)</text>
+    <text x="0" y="64" class="spec-lbl">Mobile Stack</text>
+    <text x="175" y="64" fill="#8b949e">:</text>
+    <text x="195" y="64" class="spec-val"><tspan fill="#38bdf8" font-weight="600">Flutter</tspan>, <tspan fill="#61dafb" font-weight="600">React Native</tspan>, Dart, Android (Kotlin)</text>
 
-    <!-- Web Ecosystem (React.js & Laravel) -->
-    <text x="0" y="102" class="spec-lbl">Web Stack</text>
-    <text x="175" y="102" fill="#8b949e">:</text>
-    <text x="195" y="102" class="spec-val"><tspan fill="#61dafb" font-weight="600">React.js</tspan>, <tspan fill="#ff2d20" font-weight="600">Laravel</tspan>, PHP, MySQL, REST API</text>
+    <!-- Web Ecosystem (Laravel, React, Vue) -->
+    <text x="0" y="96" class="spec-lbl">Web Stack</text>
+    <text x="175" y="96" fill="#8b949e">:</text>
+    <text x="195" y="96" class="spec-val"><tspan fill="#ff2d20" font-weight="600">Laravel</tspan>, <tspan fill="#61dafb" font-weight="600">React.js</tspan>, <tspan fill="#42b883" font-weight="600">Vue.js</tspan>, PHP, JS, FastAPI, SQL</text>
 
-    <!-- Creative & AI Tools -->
-    <text x="0" y="136" class="spec-lbl">Design &amp; AI</text>
-    <text x="175" y="136" fill="#8b949e">:</text>
-    <text x="195" y="136" class="spec-val"><tspan fill="#38bdf8">Photoshop</tspan>, Figma, OpenCV, Python, TensorFlow</text>
+    <!-- AI & Tools -->
+    <text x="0" y="128" class="spec-lbl">AI &amp; Tools</text>
+    <text x="175" y="128" fill="#8b949e">:</text>
+    <text x="195" y="128" class="spec-val"><tspan fill="#38bdf8">Python</tspan>, OpenCV, TensorFlow, PyTorch, Figma, Linux</text>
 
     <!-- Research Metrics -->
-    <text x="0" y="170" class="spec-lbl">Research Track</text>
-    <text x="175" y="170" fill="#8b949e">:</text>
-    <text x="195" y="170" class="spec-val"><tspan fill="#39d353">SINTA: 941</tspan> · <tspan fill="#38bdf8">Scholar: h-11</tspan> · <tspan fill="#fbbf24">Scopus: h-2</tspan></text>
+    <text x="0" y="160" class="spec-lbl">Research Track</text>
+    <text x="175" y="160" fill="#8b949e">:</text>
+    <text x="195" y="160" class="spec-val"><tspan fill="#39d353">SINTA: 941</tspan> · <tspan fill="#38bdf8">Scholar: h-11 (471)</tspan> · <tspan fill="#fbbf24">Scopus: h-2 (23)</tspan></text>
 
     <!-- ORCID -->
-    <text x="0" y="204" class="spec-lbl">ORCID</text>
-    <text x="175" y="204" fill="#8b949e">:</text>
-    <text x="195" y="204" class="spec-val" fill="#e6edf3">0000-0002-5360-8672</text>
+    <text x="0" y="192" class="spec-lbl">ORCID</text>
+    <text x="175" y="192" fill="#8b949e">:</text>
+    <text x="195" y="192" class="spec-val" fill="#e6edf3">0000-0002-5360-8672</text>
 
-    <!-- SAYS Portal -->
-    <text x="0" y="238" class="spec-lbl">Campus Code</text>
-    <text x="175" y="238" fill="#8b949e">:</text>
-    <text x="195" y="238" class="spec-val" fill="#e6edf3">AOP · UBSI Kampus Kota Pontianak</text>
+    <!-- Campus & Location -->
+    <text x="0" y="224" class="spec-lbl">Campus &amp; Loc</text>
+    <text x="175" y="224" fill="#8b949e">:</text>
+    <text x="195" y="224" class="spec-val" fill="#e6edf3">AOP · UBSI Pontianak · Kubu Raya, Kalbar</text>
+
+    <!-- Website -->
+    <text x="0" y="256" class="spec-lbl">Website</text>
+    <text x="175" y="256" fill="#8b949e">:</text>
+    <text x="195" y="256" class="spec-val-hi" fill="#38bdf8">https://alimustopa.my.id</text>
 
     <!-- Status -->
-    <text x="0" y="272" class="spec-lbl">Status</text>
-    <text x="175" y="272" fill="#8b949e">:</text>
-    <text x="195" y="272" class="spec-val" fill="#39d353">Active Dosen (Lektor) &amp; Cross-Platform Engineer</text>
+    <text x="0" y="288" class="spec-lbl">Status</text>
+    <text x="175" y="288" fill="#8b949e">:</text>
+    <text x="195" y="288" class="spec-val" fill="#39d353">Open for Research Collab, IT Consulting &amp; Speaking</text>
   </g>
 </g>
 
 <!-- Terminal Color Palette Blocks -->
-<g transform="translate(50, 715)">
+<g transform="translate(50, 720)">
   <rect x="0" y="0" width="36" height="18" rx="3" fill="#484f58"/>
   <rect x="44" y="0" width="36" height="18" rx="3" fill="#ff7b72"/>
   <rect x="88" y="0" width="36" height="18" rx="3" fill="#39d353"/>

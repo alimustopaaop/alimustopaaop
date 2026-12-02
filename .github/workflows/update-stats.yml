@@ -1,0 +1,42 @@
+name: Update GitHub Contribution Stats
+
+on:
+  schedule:
+    # Run daily at 00:15 UTC (07:15 WIB)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live contribution & stats SVGs
+        env:
+          # Optional: add a PAT secret named PROFILE_TOKEN (scopes: read:user, repo)
+          # to include private repository contributions even if private profile activity is hidden.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_github_stats.py --user alimustopaaop --out-dir assets
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-heatmap.svg assets/stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update GitHub contribution heatmap and stats"
+            git push
+          else
+            echo "No contribution changes to commit."
+          fi
