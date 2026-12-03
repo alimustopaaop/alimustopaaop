@@ -15,7 +15,7 @@
   <tr>
     <td valign="top" width="50%">
       <a href="https://alimustopa.my.id" target="_blank">
-        <img src="./assets/ali-card.svg" width="100%" alt="Ali Mustopa, M.Kom. — Terminal Profile Card" />
+        <img src="./assets/ali-card.svg" width="100%" alt="Ali Mustopa — Terminal Profile Card" />
       </a>
     </td>
     <td valign="top" width="50%">
@@ -24,10 +24,13 @@
   </tr>
 </table>
 
+<!--
+==================== HIDDEN SECTIONS (UNCOMMENT TO RESTORE) ====================
+
 <br/>
 <br/>
 
-<!-- Terminal Header: Academic & Research -->
+[Terminal Header: Academic & Research]
 <h3><code>alimustopaaop@github ~ $ ./academic.sh</code></h3>
 
 <p>
@@ -78,7 +81,7 @@
 <br/>
 <br/>
 
-<!-- Terminal Header: Featured Projects (Synced with alimustopa.my.id) -->
+[Terminal Header: Featured Projects (Synced with alimustopa.my.id)]
 <h3><code>alimustopaaop@github ~ $ ./projects.sh</code></h3>
 
 <table align="center" width="100%">
@@ -129,17 +132,17 @@
 <br/>
 <br/>
 
-<!-- Terminal Header: Tech Stack (Mobile, Web, AI, Design & DevOps) -->
+[Terminal Header: Tech Stack (Mobile, Web, AI, Design & DevOps)]
 <h3><code>alimustopaaop@github ~ $ ./stack.sh</code></h3>
 
 <p align="center">
-  <!-- Mobile Ecosystem -->
+  [Mobile Ecosystem]
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <!-- Web & Backend Ecosystem -->
+  [Web & Backend Ecosystem]
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -150,12 +153,12 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <!-- AI & Computer Vision -->
+  [AI & Computer Vision]
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <!-- Design, DevOps & Tools -->
+  [Design, DevOps & Tools]
   <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=black" alt="Adobe Photoshop" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
@@ -167,7 +170,7 @@
 <br/>
 <br/>
 
-<!-- Terminal Header: Contact / Links -->
+[Terminal Header: Contact / Links]
 <h3><code>alimustopaaop@github ~ $ ./contact.sh</code></h3>
 
 <p align="center">
@@ -190,5 +193,8 @@
 
 <br/>
 <p><i>💡 "Bridging academic research in Computer Vision &amp; Machine Learning with production-ready Web and Mobile engineering."</i></p>
+
+================================================================================
+-->
 
 </div>

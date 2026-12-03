@@ -37,68 +37,108 @@
   <circle cx="482" cy="210" r="9" fill="#238636" stroke="#0d1117" stroke-width="3" />
 
   <!-- Name & Title -->
+  <text x="420.0" y="274" fill="#e6edf3" font-size="26" font-weight="700" text-anchor="middle">Ali Mustopa</text>
+  <text x="420.0" y="304" fill="#38bdf8" font-size="15" font-weight="600" text-anchor="middle">Lecturer &amp; Software Developer</text>
+  <!-- HIDDEN SUBTITLE (uncomment to restore):
   <text x="420.0" y="268" fill="#e6edf3" font-size="25" font-weight="700" text-anchor="middle">Ali Mustopa, M.Kom.</text>
   <text x="420.0" y="295" fill="#38bdf8" font-size="15" font-weight="600" text-anchor="middle">Dosen (Lektor) · Program Studi Informatika</text>
   <text x="420.0" y="318" fill="#8b949e" font-size="13" text-anchor="middle">Universitas Bina Sarana Informatika (Kampus Kota Pontianak)</text>
+  -->
 </g>
 
 <!-- Divider -->
 <line x1="40" y1="344" x2="800" y2="344" stroke="#30363d" stroke-dasharray="4 4"/>
 
-<!-- System Specs (Neofetch style) -->
+<!-- System Specs (Minimal Intro) -->
+<g class="fade-in" style="animation-delay: 0.25s;">
+  <g transform="translate(50, 404)">
+    <!-- Name -->
+    <text x="0" y="0" class="spec-lbl">User</text>
+    <text x="155" y="0" fill="#8b949e">:</text>
+    <text x="175" y="0" class="spec-val-hi" fill="#e6edf3">Ali Mustopa</text>
+
+    <!-- Role -->
+    <text x="0" y="46" class="spec-lbl">Role</text>
+    <text x="155" y="46" fill="#8b949e">:</text>
+    <text x="175" y="46" class="spec-val-hi" fill="#39d353">Lecturer &amp; Software Developer</text>
+
+    <!-- Focus -->
+    <text x="0" y="92" class="spec-lbl">Focus</text>
+    <text x="155" y="92" fill="#8b949e">:</text>
+    <text x="175" y="92" class="spec-val-hi" fill="#c084fc">AI, Computer Vision, Web &amp; Mobile</text>
+
+    <!-- Website -->
+    <text x="0" y="138" class="spec-lbl">Website</text>
+    <text x="155" y="138" fill="#8b949e">:</text>
+    <text x="175" y="138" class="spec-val-hi" fill="#38bdf8">https://alimustopa.my.id</text>
+
+    <!-- GitHub -->
+    <text x="0" y="184" class="spec-lbl">GitHub</text>
+    <text x="155" y="184" fill="#8b949e">:</text>
+    <text x="175" y="184" class="spec-val" fill="#e6edf3">@alimustopaaop</text>
+
+    <!-- Status -->
+    <text x="0" y="230" class="spec-lbl">Status</text>
+    <text x="155" y="230" fill="#8b949e">:</text>
+    <text x="175" y="230" class="spec-val" fill="#39d353">Building &amp; exploring software</text>
+  </g>
+</g>
+
+<!-- HIDDEN DETAILED SPECS (uncomment to restore):
 <g class="fade-in" style="animation-delay: 0.25s;">
   <g transform="translate(50, 376)">
-    <!-- Academic Position -->
+    [Academic Position]
     <text x="0" y="0" class="spec-lbl">Position</text>
     <text x="175" y="0" fill="#8b949e">:</text>
     <text x="195" y="0" class="spec-val-hi" fill="#39d353">Dosen (Lektor) <tspan fill="#8b949e" font-weight="normal">(NIP: 202110259 · NIDN: 0327119601)</tspan></text>
 
-    <!-- Specialization -->
+    [Specialization]
     <text x="0" y="32" class="spec-lbl">Specialization</text>
     <text x="175" y="32" fill="#8b949e">:</text>
     <text x="195" y="32" class="spec-val-hi" fill="#c084fc">Computer Vision, Machine Learning &amp; Image Processing</text>
 
-    <!-- Mobile Ecosystem (Flutter & React Native) -->
+    [Mobile Ecosystem]
     <text x="0" y="64" class="spec-lbl">Mobile Stack</text>
     <text x="175" y="64" fill="#8b949e">:</text>
     <text x="195" y="64" class="spec-val"><tspan fill="#38bdf8" font-weight="600">Flutter</tspan>, <tspan fill="#61dafb" font-weight="600">React Native</tspan>, Dart, Android (Kotlin)</text>
 
-    <!-- Web Ecosystem (Laravel, React, Vue) -->
+    [Web Ecosystem]
     <text x="0" y="96" class="spec-lbl">Web Stack</text>
     <text x="175" y="96" fill="#8b949e">:</text>
     <text x="195" y="96" class="spec-val"><tspan fill="#ff2d20" font-weight="600">Laravel</tspan>, <tspan fill="#61dafb" font-weight="600">React.js</tspan>, <tspan fill="#42b883" font-weight="600">Vue.js</tspan>, PHP, JS, FastAPI, SQL</text>
 
-    <!-- AI & Tools -->
+    [AI & Tools]
     <text x="0" y="128" class="spec-lbl">AI &amp; Tools</text>
     <text x="175" y="128" fill="#8b949e">:</text>
     <text x="195" y="128" class="spec-val"><tspan fill="#38bdf8">Python</tspan>, OpenCV, TensorFlow, PyTorch, Figma, Linux</text>
 
-    <!-- Research Metrics -->
+    [Research Metrics]
     <text x="0" y="160" class="spec-lbl">Research Track</text>
     <text x="175" y="160" fill="#8b949e">:</text>
     <text x="195" y="160" class="spec-val"><tspan fill="#39d353">SINTA: 941</tspan> · <tspan fill="#38bdf8">Scholar: h-11 (471)</tspan> · <tspan fill="#fbbf24">Scopus: h-2 (23)</tspan></text>
 
-    <!-- ORCID -->
+    [ORCID]
     <text x="0" y="192" class="spec-lbl">ORCID</text>
     <text x="175" y="192" fill="#8b949e">:</text>
     <text x="195" y="192" class="spec-val" fill="#e6edf3">0000-0002-5360-8672</text>
 
-    <!-- Campus & Location -->
+    [Campus & Location]
     <text x="0" y="224" class="spec-lbl">Campus &amp; Loc</text>
     <text x="175" y="224" fill="#8b949e">:</text>
     <text x="195" y="224" class="spec-val" fill="#e6edf3">AOP · UBSI Pontianak · Kubu Raya, Kalbar</text>
 
-    <!-- Website -->
+    [Website]
     <text x="0" y="256" class="spec-lbl">Website</text>
     <text x="175" y="256" fill="#8b949e">:</text>
     <text x="195" y="256" class="spec-val-hi" fill="#38bdf8">https://alimustopa.my.id</text>
 
-    <!-- Status -->
+    [Status]
     <text x="0" y="288" class="spec-lbl">Status</text>
     <text x="175" y="288" fill="#8b949e">:</text>
     <text x="195" y="288" class="spec-val" fill="#39d353">Open for Research Collab, IT Consulting &amp; Speaking</text>
   </g>
 </g>
+-->
 
 <!-- Terminal Color Palette Blocks -->
 <g transform="translate(50, 720)">
@@ -123,8 +163,8 @@
 
 <!-- Status line at bottom with prompt -->
 <line x1="0" y1="810" x2="840" y2="810" stroke="#30363d"/>
-<text x="30" y="845" fill="#7d8590" font-size="14">alimustopaaop@github:~$ <tspan fill="#38bdf8">whoami</tspan> --verified</text>
-<rect x="440" y="833" width="8" height="15" fill="#38bdf8">
+<text x="30" y="845" fill="#7d8590" font-size="14">alimustopaaop@github:~$ <tspan fill="#38bdf8">whoami</tspan></text>
+<rect x="292" y="833" width="8" height="15" fill="#38bdf8">
   <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/>
 </rect>
 
