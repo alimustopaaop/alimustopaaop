@@ -60,10 +60,29 @@ def get_account_start_year(username: str, token: str | None = None, default_year
 
 
 def fetch_year_via_graphql(username: str, year: int, token: str):
+    # Query `viewer` if the token belongs to `username` (guarantees private repo contributions
+    # are included with `repo` + `read:user` scopes even if profile private-activity toggle is off).
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
+      viewer {
+        login
+        contributionsCollection(from: $from, to: $to) {
+          restrictedContributionsCount
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+                contributionLevel
+              }
+            }
+          }
+        }
+      }
       user(login: $login) {
         contributionsCollection(from: $from, to: $to) {
+          restrictedContributionsCount
           contributionCalendar {
             totalContributions
             weeks {
@@ -99,16 +118,29 @@ def fetch_year_via_graphql(username: str, year: int, token: str):
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "User-Agent": "alimustopaaop-profile-updater/2.0",
+            "User-Agent": "alimustopaaop-profile-updater/2.1",
         },
         method="POST",
     )
     ctx = ssl.create_default_context()
     with urllib.request.urlopen(req, timeout=25, context=ctx) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    if "errors" in data:
+    if "errors" in data and not data.get("data"):
         raise RuntimeError(f"GraphQL error for {year}: {data['errors']}")
-    cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+
+    viewer = (data.get("data") or {}).get("viewer")
+    user = (data.get("data") or {}).get("user")
+    if viewer and (viewer.get("login") or "").lower() == username.lower():
+        coll = viewer["contributionsCollection"]
+        source = "viewer (public+private)"
+    elif user:
+        coll = user["contributionsCollection"]
+        source = "user"
+    else:
+        raise RuntimeError(f"GraphQL returned neither viewer nor user for {year}: {data}")
+
+    cal = coll["contributionCalendar"]
+    private_cnt = int(coll.get("restrictedContributionsCount") or 0)
     weeks = []
     for w in cal["weeks"]:
         week_days = []
@@ -121,7 +153,9 @@ def fetch_year_via_graphql(username: str, year: int, token: str):
             })
         if week_days:
             weeks.append(week_days)
-    return int(cal["totalContributions"]), weeks
+    total = int(cal["totalContributions"])
+    print(f"  [{source}] {year}: total={total} (restricted/private={private_cnt})")
+    return total, weeks
 
 
 def parse_contributions_html(html: str, year: int | None = None):
